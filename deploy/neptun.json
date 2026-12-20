@@ -1,8 +1,8 @@
 {
-  "seq": 12,
-  "storePath": "/nix/store/brv1yc67x99c076zcxggmwr4vhsda3dx-nixos-system-neptun-26.05.20261211.d80303f",
-  "narHash": "sha256-oeMpFcOZfBm3lrVfRxuxIGF4XjpvO6xLkMm76gk050o=",
-  "rev": "688f9201253855cbb444b9a706ea49dc19d181fc",
-  "built": "2026-12-13T13:37:24Z",
-  "bootFp": "e95b381855645e8b60fae2770844ec7e6272835f4f70f40cee6186b031edd134"
+  "seq": 13,
+  "storePath": "/nix/store/pwq2lyff1wiicgllm5mrypwf5258028q-nixos-system-neptun-26.05.20261218.048a61b",
+  "narHash": "sha256-DJFpAJVMZWgsS1b1sM/o1z0geMX8dE5oiFC+nYuFl70=",
+  "rev": "90df57f9ad5b81f9705acd230cdeb5ab49563e38",
+  "built": "2026-12-20T05:17:23Z",
+  "bootFp": "06c0f82394078365948d6575169aad2592974c20ee113fbfa0431e5401dadd80"
 }
